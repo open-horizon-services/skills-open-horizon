@@ -50,11 +50,9 @@ openspec init
 # choose your editor and [Enter]
 ```
 
-### Optionally install Obsidian
+### Documentation format (OKF)
 
-Install the Obsidian desktop app and activate the CLI, then run the `init-obsidian` skill to set up an Obsidian vault for managing memories and keeping your context clean.
-
-For full instructions refer to [`.agents/skills/init-obsidian/SKILL.md`](.agents/skills/init-obsidian/SKILL.md).
+Documentation in Open Horizon service repositories is plain Markdown, compatible with the Open Knowledge Format (OKF). No dedicated memory/notes skill is installed by this repository; keep documentation as ordinary Markdown files in the repo (see the OKF specification linked from issue #14).
 
 ## Skills
 
@@ -65,7 +63,6 @@ For full instructions refer to [`.agents/skills/init-obsidian/SKILL.md`](.agents
 | `init-readme` | Create a `README.md` with standard Open Horizon sections or audit an existing one for missing sections |
 | `init-maintainers` | Create or update `MAINTAINERS.md` in the canonical Open Horizon table format |
 | `init-makefile` | Stub a `Makefile` with standard Open Horizon targets for services using third-party containers |
-| `init-obsidian` | Set up Obsidian CLI and install skills for memory management |
 | `gitignore-snippets` | Reference library of `.gitignore` snippets for common stacks (Node, Python, Java, Go, etc.) |
 
 ## Initialize the repository
